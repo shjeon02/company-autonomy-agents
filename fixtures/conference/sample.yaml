@@ -1,0 +1,18 @@
+event:
+  name: "KubeCon + CloudNativeCon Europe 2026"
+  url: "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/"
+  dates_candidate:
+    - "2026-03-17"
+    - "2026-03-20"
+  location: "Amsterdam, NL"
+goals:
+  - networking
+  - GPU/K8s learning
+  - ThakiCloud visibility
+budget:
+  max_total_usd: 3500
+  travel_from: "Seoul"
+constraints:
+  blackout_dates:
+    - "2026-03-15"
+  approval_needed: true

@@ -1,0 +1,20 @@
+report_month: "2026-05"
+pay_currency: "USD"
+receipts_dir: "fixtures/receipts"
+line_items:
+  - date: "2026-05-03"
+    vendor: "AWS"
+    amount: 42.50
+    currency: "USD"
+    category_hint: "software"
+    description: "EC2 dev instance May"
+    receipt_file: "placeholder.txt"
+    business_purpose: "AI platform dev environment"
+  - date: "2026-05-12"
+    vendor: "N/A"
+    amount: 89000
+    currency: "KRW"
+    category_hint: "meals"
+    description: "Client dinner with partner"
+    receipt_file: "placeholder.txt"
+    business_purpose: "Customer meeting"

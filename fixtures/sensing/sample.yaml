@@ -1,0 +1,15 @@
+topic: "Slurm-on-K8s (Slinky) + GPU orchestration"
+period: "2026-Q2"
+scope:
+  - "Kubernetes batch scheduling"
+  - "GPU sharing / MIG / vGPU"
+  - "HPC-on-cloud trends"
+sources:
+  papers: true
+  github: true
+  conferences: true
+competitors:
+  - "Run:ai"
+  - "NVIDIA DGX Cloud"
+output_language: "ko"
+depth: "standard"

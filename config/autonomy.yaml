@@ -1,0 +1,4 @@
+slack_channel_id: "C0AA8NT4T8T"
+default_pay_currency: "USD"
+outputs_dir: "outputs"
+inputs_dir: "inputs"

@@ -1,0 +1,8 @@
+# Map category_hint (input YAML) → Deel Category label
+mappings:
+  meals: "Meal with Customer or Partner"
+  travel: "Travel Expenses"
+  software: "Software/Cloud"
+  equipment: "Equipment Purchase"
+  office: "Office Supplies"
+  other: "Other"
